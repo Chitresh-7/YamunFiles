@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Yamun Files</title>
+  <meta name="description" content="A personal horror story archive, made for someone special." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ============================================================
+       LANDING PAGE
+       ============================================================ -->
+  <section id="landing" aria-label="Landing screen">
+    <div class="landing-inner">
+
+      <div class="landing-sigil">◆ &nbsp; The Yamun Files &nbsp; ◆</div>
+
+      <!-- Terminal typing area -->
+      <div class="terminal-box" id="terminal" aria-live="polite">
+        <span class="cursor" id="cursor"></span>
+      </div>
+
+      <!-- Enter button (appears after animation) -->
+      <button class="enter-btn" id="enter-btn" aria-label="Enter the archive">
+        [ Enter the Archive ]
+      </button>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ARCHIVE PAGE
+       ============================================================ -->
+  <main id="archive" aria-label="Story archive">
+
+    <!-- Navigation -->
+    <nav class="archive-nav">
+      <div class="nav-logo">The Yamun Files</div>
+      <div class="nav-right">
+        <div class="reader-badge">
+          <div>Reader: <span class="badge-name">Yamun</span></div>
+          <div><span class="badge-dot"></span><span class="badge-status">Authorized</span></div>
+        </div>
+        <button class="sound-toggle" id="sound-toggle" aria-label="Toggle ambient sound">
+          ♪ Ambient: OFF
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="archive-hero">
+      <div class="archive-eyebrow">◆ &nbsp; For the scaredy cat &nbsp; ◆</div>
+      <h1 class="archive-title">Yamun<br>Files</h1>
+      <p class="archive-subtitle">Warning: may cause overthinking. Read at your own risk.</p>
+      <div class="archive-divider"></div>
+      <p class="dedication">
+        <strong>This small archive</strong> was made for someone special —<br>
+        
+      </p>
+    </header>
+
+    <!-- Story Grid (populated by JS) -->
+    <section class="story-grid" id="story-grid" aria-label="Story collection"></section>
+
+    <!-- Footer -->
+    <footer class="archive-footer">
+      <div>Made with love ❤️ for someone who once told me she loves horror stories &nbsp;<span class="heart">🐼</span>&nbsp;<span class="flower">🌼</span></div>
+      <div style="margin-top:0.5rem; color: var(--text-faint); font-size: 0.6rem; letter-spacing: 0.2em;">
+        &copy; YAMUN FILES &nbsp;·&nbsp; ALL STORIES CLASSIFIED &nbsp;·&nbsp; READER: YAMUN
+      </div>
+    </footer>
+
+  </main>
+
+
+  <!-- ============================================================
+       STORY READING PAGE
+       ============================================================ -->
+  <article id="story-page" aria-label="Story reader">
+
+    <!-- Reading progress bar -->
+    <div class="reading-progress" aria-hidden="true">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="story-nav">
+      <button class="back-btn" id="back-btn" aria-label="Back to archive">
+        <span class="back-arrow">←</span> Archive
+      </button>
+      <div class="story-nav-title" id="story-nav-title"></div>
+      <div style="width:80px"></div><!-- spacer -->
+    </nav>
+
+    <!-- Story content -->
+    <div class="story-content">
+      <div class="story-category" id="story-category"></div>
+      <h1 class="story-heading"  id="story-heading"></h1>
+      <p  class="story-lede"     id="story-lede"></p>
+      <div class="story-body"    id="story-body"></div>
+
+      <div class="story-end">
+        <div class="story-end-glyph">◆ &nbsp; End of Record &nbsp; ◆</div>
+      </div>
+    </div>
+
+  </article>
+
+  <!-- Ambient sound visualizer (always present, hidden by default) -->
+  <div id="sound-indicator" aria-hidden="true">
+    <div class="sound-bar"></div>
+    <div class="sound-bar"></div>
+    <div class="sound-bar"></div>
+    <div class="sound-bar"></div>
+    <div class="sound-bar"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
