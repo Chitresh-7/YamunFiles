@@ -135,6 +135,47 @@ const STORIES = [
         `There are also stories about who she was. she was once very beautiful. The wife of a samurai. But she cheated. When her husband found out, he cut her mouth and said: "Now who will call you beautiful?" After she died, her spirit returned. Still asking the same question. Still searching for an answer..`,
 
       ]
+    },
+     {
+      id: 'Bhopal Tragedy',
+      number: '007',
+      title: 'Bhopal Tragedy',
+      preview: "In the middle of the night, a silent cloud of toxic gas spread through Bhopal, killing thousands as they slept",
+      category: 'Tragedy',
+      readTime: '10 min read',
+      lede: "What followed was not just a disaster, but a slow, ongoing tragedy—where survivors continue to suffer decades later, while those responsible were never truly held accountable.",
+      body: [
+        `The Tragedy of the Bhopal Gas Leak (December 2–3, 1984) This is not a legend. It is the world's worst industrial disaster. And it happened in the middle of the night.`,
+        `At around 12:30 AM, a poisonous gas called methyl isocyanate started leaking from the Union Carbide pesticide plant in Bhopal, Madhya Pradesh. The safety systems were broken or turned off. The alarms did not work. No one warned the city..`,
+        `The gas was heavier than air. It stayed low to the ground. It crept into homes, into huts, into the streets where poor families slept outside for cool air.`,
+        `People woke up choking. Their eyes burned. Their chests felt like they were on fire. Children stopped breathing in their mothers' arms. Entire families died in their beds—father, mother, grandparents, babies—all found lying together the next morning.`,
+        `By sunrise, dead bodies filled the streets. People staggered blindly, hands out, because they could no longer see. Animals lay dead in the gutters. Dogs. Cows. Rats. Hospitals were overwhelmed. There was no medicine for gas poisoning. Doctors did not even know what gas it was. Patients vomited black liquid. Some clawed at their own chests trying to breathe.`,
+        `The official death count is often said to be around 4,000. But the reality is far worse. The city's crematoriums and burial grounds ran out of space. Bodies were stacked like wood. One crematorium worker later said: "We stopped counting after the first night. There was no time. Just fire and smoke and more bodies."`,
+        `Over the years, more than 15,000 to 20,000 people died from gas-related illnesses. Still today, children born after 1984 have deformities, lung diseases, and cancers at rates far above normal. The toxic chemicals were never fully cleaned from the ground and water.`,
+        `And the man responsible? The CEO of Union Carbide, Warren Anderson, was released on bail and allowed to leave India. He never returned. He died in 2014 in the United States, never spending a single day in jail.`,
+        `The abandoned factory still stands in Bhopal. Rusted. Leaking. Surrounded by homes. People still live next to it because they have nowhere else to go. They drink the poisoned water. They breathe the poisoned air. They give birth to poisoned children.`,
+        `An old survivor once told a journalist: "The gas killed my husband and my son in one night. Then it took my lungs. Then it took my daughter's baby, who was born without eyes. What ghost can be worse than that? The ghost of a company that is still alive while we die."`
+      ]
+    },
+     {
+      id: 'Yotsuya kaiden',
+      number: '008',
+      title: 'Yotsuya Kaiden',
+      preview: "A man poisoned his own wife to escape poverty and remarry for status",
+      category: 'Revenge Ghost Story',
+      readTime: '7 min read',
+      lede: "But after her death, her disfigured face began appearing everywhere—driving him into madness as guilt took the form of a ghost he could never escape.",
+      body: [
+        `This story is called Yotsuya Kaidan and the ghost is named Oiwa. It became one of Japan’s most famous horror stories and is still performed in Kabuki theatre.`,
+        `Oiwa was married to a poor samurai named Iemon. At first they loved each other. But life became difficult: Poverty, Stress, Frustration, Iemon slowly began to resent her. Not because she did anything wrong. But because she reminded him of his failures.`,
+        `A rich family offered Iemon a chance: Marry their daughter. Gain status. Gain money. But he was already married. So he decided to remove Oiwa. Not by divorce. By something darker. The poison`,
+        `He gave her medicine through another woman pretending to help. But the medicine was poison. Not fast poison. Slow poison. It didn't kill her immediately. Instead it: Damaged her face Made her hair fall out, Caused swelling, Disfigured her appearance When she looked in the mirror she screamed. Her face was twisted. Eye drooping, Skin damaged.`,
+        `She asked: "What happened to me?" The cruelty: Iemon pretended to be disgusted. He even hired a man to "comfort" her to create fake evidence she was unfaithful. But the man felt pity and told her the truth instead: Her husband poisoned her.`,
+        `Shocked and heartbroken, Oiwa collapsed. In some versions she died from poison. In others from despair. But before death she swore: "I will make you regret this." This is important in Japanese ghost belief. A strong dying emotion can create a revenge spirit.`,
+        `After her death Iemon remarried. But strange things started happening. On his wedding night: When he looked at his new wife’s face… He saw Oiwa. Her disfigured face. Looking at him silently. He panicked and killed the woman. But when lights came on… It was his new wife. Not Oiwa.`,
+        `He saw her everywhere. In lantern light. In reflections. In shadows. Sometimes her face would appear on paper doors.Sometimes in water. Sometimes on sleeping faces. He couldn't escape her memory.`,
+        `Driven mad by guilt and fear, Iemon lost everything. His career. His sanity. His relationships. In many versions he dies alone, haunted by visions of Oiwa until the end.`,
+      ]
     }
   ];
 
